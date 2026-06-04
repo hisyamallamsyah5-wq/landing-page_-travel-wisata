@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Jelajahi keindahan dunia bersama LuxeVoyage. Paket travel wisata premium dengan pelayanan eksekutif dan harga terbaik.">
+    <meta name="keywords" content="travel wisata, paket liburan, tour premium, luxevoyage, bento liburan">
+    <meta name="author" content="Arya Chandra Dinata">
+
+    <meta property="og:title" content="LuxeVoyage - Paket Travel Wisata Premium & Eksekutif">
+    <meta property="og:description"
+        content="Temukan pengalaman liburan tidak terlupakan dengan pelayanan bintang lima bersama kami.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600">
+    <meta property="og:type" content="website">
+
+    <title>LuxeVoyage | Executive Travel & Tour</title>
+
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/201/201623.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top modern-navbar">
+        <div class="container">
+            <a class="navbar-brand text-uppercase d-flex align-items-center" href="#">
+                <i class="fa-solid fa-compass me-2 brand-icon"></i>
+                <span>Luxe<span class="text-gold">Voyage</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-link nav-link id-theme-toggle" id="themeToggle" type="button"
+                            aria-label="Toggle Theme">
+                            <i class="fa-solid fa-moon"></i>
+                        </button>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-gold px-4 rounded-pill" href="#contact">Daftar Sekarang</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section d-flex align-items-center position-relative overflow-hidden">
+        <div class="container position-relative z-2 text-white">
+            <div class="row align-items-center min-vh-100 py-5">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1200">
+                    <span class="badge bg-gold text-dark mb-3 px-3 py-2 text-uppercase fw-bold">Executive Edition</span>
+                    <h1 class="display-4 fw-bold mb-3 header-title">Solusi Perjalanan Wisata Terbaik Untuk Anda</h1>
+                    <p class="lead mb-4 opacity-75">Nikmati keindahan destinasi premium dunia dengan pelayanan eksklusif
+                        bintang lima yang dirancang khusus untuk kenyamanan optimal Anda.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#services" class="btn btn-gold btn-lg rounded-pill px-4 shadow">Booking Sekarang</a>
+                        <a href="#about" class="btn btn-outline-light btn-lg rounded-pill px-4">Pelajari Lebih
+                            Lanjut</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0 text-center" data-aos="zoom-in" data-aos-duration="1500">
+                    <div class="hero-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?q=80&w=600"
+                            class="img-fluid rounded-4 shadow-lg main-hero-img" alt="Ilustrasi Travel LuxeVoyage"
+                            loading="lazy">
+                        <div class="floating-card glass-card p-3 rounded-3 d-flex align-items-center gap-3">
+                            <div class="icon-circle bg-gold text-dark"><i class="fa-solid fa-star"></i></div>
+                            <div class="text-start">
+                                <h6 class="mb-0 fw-bold text-navy text-white-dark">4.9/5 Rating</h6>
+                                <small class="text-muted text-white-dark-50">Dari 10K+ Travelers</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave"></div>
+    </header>
+
+    <section id="about" class="about-section py-5 section-padding">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-up" data-aos-duration="1000">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=600"
+                        class="img-fluid rounded-4 shadow" alt="Tentang Kami" loading="lazy">
+                </div>
+                <div class="col-lg-6 ps-lg-5" data-aos="fade-up" data-aos-duration="1200">
+                    <div class="section-tag mb-2">Tentang Perusahaan</div>
+                    <h2 class="section-title fw-bold mb-4">LuxeVoyage Luxury Travel</h2>
+                    <p class="text-secondary mb-4 custom-text-justify">LuxeVoyage adalah penyedia jasa tour dan travel
+                        premium yang berkomitmen menghadirkan petualangan otentik namun tetap berkelas. Kami percaya
+                        bahwa perjalanan terbaik didapatkan dari kombinasi destinasi menakjubkan dan kenyamanan tanpa
+                        kompromi.</p>
+
+                    <ul class="nav nav-pills mb-3 custom-pills" id="pills-tab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="pills-visi-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-visi" type="button" role="tab">Visi & Misi</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-keunggulan-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-keunggulan" type="button" role="tab">Keunggulan</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content glass-card p-4 rounded-3 border" id="pills-tabContent">
+                        <div class="tab-pane fade show active" id="pills-visi" role="tabpanel">
+                            <h6 class="fw-bold text-gold">Visi Kami</h6>
+                            <p class="small text-muted mb-3">Menjadi trendsetter layanan agensi travel eksekutif yang
+                                diakui secara global atas kualitas layanan prima.</p>
+                            <h6 class="fw-bold text-gold">Misi Kami</h6>
+                            <p class="small text-muted mb-0">Memberikan rancangan itinerary kustomisasi tinggi, jaminan
+                                keamanan berlapis, dan layanan akomodasi kelas satu.</p>
+                        </div>
+                        <div class="tab-pane fade" id="pills-keunggulan" role="tabpanel">
+                            <div class="d-flex align-items-center mb-2 gap-3">
+                                <i class="fa-solid fa-circle-check text-gold"></i>
+                                <span class="small text-muted">Akses Eksklusif ke Lounge Premium Bandara.</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-2 gap-3">
+                                <i class="fa-solid fa-circle-check text-gold"></i>
+                                <span class="small text-muted">Pemandu Wisata Berlisensi dan Berbahasa
+                                    Multilingual.</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-gold"></i>
+                                <span class="small text-muted">Asuransi Perjalanan Komprehensif Selama Tour Beserta
+                                    Layanan Darurat 24 Jam.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="features" class="features-section py-5 bg-light-section section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-down">
+                <div class="section-tag mb-2">Mengapa Memilih Kami</div>
+                <h2 class="section-title fw-bold">Fitur Pelayanan Terbaik</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="bento-card p-4 h-100 d-flex flex-column justify-content-between text-white rounded-4"
+                        style="background: linear-gradient(135deg, #0a192f, #172a45);">
+                        <div>
+                            <div class="bento-icon-wrapper mb-4 text-gold"><i class="fa-solid fa-crown fa-2x"></i></div>
+                            <h4 class="fw-bold mb-2 text-gold">Layanan VIP</h4>
+                            <p class="small opacity-75">Akses eksklusif ke airport lounge, penjemputan armada mewah, dan pendampingan personal selama perjalanan.</p>
+                        </div>
+                        <span class="badge bg-white-50 text-dark align-self-start mt-3">Executive Experience</span>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="bento-card p-4 h-100 d-flex flex-column justify-content-between bg-glass-bento border rounded-4">
+                        <div>
+                            <div class="bento-icon-wrapper mb-4 text-navy"><i class="fa-solid fa-user-shield fa-2x"></i></div>
+                            <h4 class="fw-bold mb-2 text-navy text-white-dark">Privasi Terjamin</h4>
+                            <p class="small text-secondary">Rancangan perjalanan privat (private tour) yang fleksibel, memastikan kenyamanan intimasi Anda bersama keluarga.</p>
+                        </div>
+                        <span class="badge bg-navy text-gold align-self-start mt-3">100% Private Tour</span>
+                    </div>
+                </div>
+                
+                <div class="col-md-12 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="bento-card p-4 h-100 d-flex flex-column justify-content-between bg-glass-bento border rounded-4">
+                        <div>
+                            <div class="bento-icon-wrapper mb-4 text-navy"><i class="fa-solid fa-hotel fa-2x"></i></div>
+                            <h4 class="fw-bold mb-2 text-navy text-white-dark">Akomodasi Bintang 5</h4>
+                            <p class="small text-secondary">Bekerja sama hanya dengan resort, hotel, dan villa premium terbaik dunia yang memiliki rating dan reputasi sempurna.</p>
+                        </div>
+                        <span class="badge bg-success align-self-start mt-3">Luxury Lodging</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section py-5 section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-down">
+                <div class="section-tag mb-2">Paket Populer</div>
+                <h2 class="section-title fw-bold">Layanan Tour Wisata Eksklusif</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 product-card border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1505881502353-a1986add3762?q=80&w=600"
+                                class="card-img-top card-zoom-img" alt="Raja Ampat" loading="lazy">
+                            <span
+                                class="position-absolute top-0 end-0 bg-gold text-dark fw-bold m-3 px-3 py-1 rounded-pill small shadow">Best
+                                Seller</span>
+                        </div>
+                        <div class="card-body p-4 bg-glass-card">
+                            <h5 class="card-title fw-bold text-navy text-white-dark">Raja Ampat Paradise</h5>
+                            <div class="d-flex align-items-center mb-2 text-warning small">
+                                <i class="fa-solid fa-star me-1"></i><i class="fa-solid fa-star me-1"></i><i
+                                    class="fa-solid fa-star me-1"></i><i class="fa-solid fa-star me-1"></i><i
+                                    class="fa-solid fa-star me-1"></i>
+                                <span class="text-muted ms-2">(142 Ulasan)</span>
+                            </div>
+                            <p class="card-text text-muted small">Eksplorasi gugusan pulau karang eksotis dengan
+                                fasilitas yacht pribadi kelas eksekutif.</p>
+                            <hr class="text-muted opacity-25">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <small class="text-muted d-block">Mulai dari</small>
+                                    <span class="fs-5 fw-bold text-gold">Rp 14.500.000</span>
+                                </div>
+                                <a href="#contact" class="btn btn-outline-navy rounded-pill px-3 py-2 btn-sm">Detail
+                                    Tour</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 product-card border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=600"
+                                class="card-img-top card-zoom-img" alt="Bali Luxury Tour" loading="lazy">
+                        </div>
+                        <div class="card-body p-4 bg-glass-card">
+                            <h5 class="card-title fw-bold text-navy text-white-dark">Bali Luxury Resort & Tour</h5>
+                            <div class="d-flex align-items-center mb-2 text-warning small">
+                                <i class="fa-solid fa-star me-1"></i><i class="fa-solid fa-star me-1"></i><i
+                                    class="fa-solid fa-star me-1"></i><i class="fa-solid fa-star me-1"></i><i
+                                    class="fa-solid fa-star-half-stroke me-1"></i>
+                                <span class="text-muted ms-2">(98 Ulasan)</span>
+                            </div>
+                            <p class="card-text text-muted small">Staycation premium di Ubud Private Villa digabungkan
+                                dengan dinner romantis tepi pantai Seminyak.</p>
+                            <hr class="text-muted opacity-25">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <small class="text-muted d-block">Mulai dari</small>
+                                    <span class="fs-5 fw-bold text-gold">Rp 8.900.000</span>
+                                </div>
+                                <a href="#contact" class="btn btn-outline-navy rounded-pill px-3 py-2 btn-sm">Detail
+                                    Tour</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 product-card border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=600"
+                                class="card-img-top card-zoom-img" alt="Kyoto Cultural Heritage" loading="lazy">
+                            <span
+                                class="position-absolute top-0 end-0 bg-dark text-white fw-bold m-3 px-3 py-1 rounded-pill small shadow">Premium
+                                Internasional</span>
+                        </div>
+                        <div class="card-body p-4 bg-glass-card">
+                            <h5 class="card-title fw-bold text-navy text-white-dark">Kyoto Historical Heritage</h5>
+                            <div class="d-flex align-items-center mb-2 text-warning small">
+                                <i class="fa-solid fa-star me-1"></i><i class="fa-solid fa-star me-1"></i><i
+                                    class="fa-solid fa-star me-1"></i><i class="fa-solid fa-star me-1"></i><i
+                                    class="fa-solid fa-star me-1"></i>
+                                <span class="text-muted ms-2">(211 Ulasan)</span>
+                            </div>
+                            <p class="card-text text-muted small">Rasakan atmosfer keaslian budaya Jepang kuno dengan
+                                akomodasi penginapan Ryokan tradisional bintang lima.</p>
+                            <hr class="text-muted opacity-25">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <small class="text-muted d-block">Mulai dari</small>
+                                    <span class="fs-5 fw-bold text-gold">Rp 28.000.000</span>
+                                </div>
+                                <a href="#contact" class="btn btn-outline-navy rounded-pill px-3 py-2 btn-sm">Detail
+                                    Tour</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="testimonial-section py-5 bg-light-section section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-down">
+                <div class="section-tag mb-2">Ulasan Pengguna</div>
+                <h2 class="section-title fw-bold">Kisah Sukses Traveler Kami</h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- TESTIMONIAL 1: NADIA OMARA -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-box bg-glass-card p-4 rounded-4 shadow-sm border h-100 position-relative">
+                        <i class="fa-solid fa-quote-left quote-icon opacity-25 position-absolute top-0 end-0 m-4 fa-2x text-gold"></i>
+                        <p class="small text-secondary mb-4 italic">"Pelayanan luar biasa! Dari penjemputan bandara
+                            hingga pemilihan hotel premium, semuanya berjalan sempurna tanpa hambatan sama sekali. Next
+                            bakal order lagi di sini."</p>
+                        <div class="d-flex align-items-center gap-3">
+                            <img src="https://image.idntimes.com/post/20231003/3-bee58c8c394a15b18240c20297a4d9f8.jpg?q=80&w=150"
+                                class="rounded-circle profile-img-testi" alt="Nadia Omara" loading="lazy">
+                            <div>
+                                <h6 class="mb-0 fw-bold text-navy text-white-dark">Nadia Omara</h6>
+                                <small class="text-muted">Youtuber</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TESTIMONIAL 2: DR TIRTA -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-box bg-glass-card p-4 rounded-4 shadow-sm border h-100 position-relative">
+                        <i class="fa-solid fa-quote-left quote-icon opacity-25 position-absolute top-0 end-0 m-4 fa-2x text-gold"></i>
+                        <p class="small text-secondary mb-4 italic">"Sangat merekomendasikan paket Raja Ampat Paradise.
+                            Itinerary yang fleksibel tapi terorganisir membuat liburan keluarga kami menjadi momen
+                            terbaik tahun ini."</p>
+                        <div class="d-flex align-items-center gap-3">
+                            <img src="https://assets.poskota.co.id/crop/original/medias/2026/Feb/17/cuplikanlayar2026-02-17090427.png?q=80&w=150"
+                                class="rounded-circle profile-img-testi" alt="Dr Tirta" loading="lazy">
+                            <div>
+                                <h6 class="mb-0 fw-bold text-navy text-white-dark">Dr Tirta</h6>
+                                <small class="text-muted">Dokter Umum</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TESTIMONIAL 3: REZA RAHADIAN -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-box bg-glass-card p-4 rounded-4 shadow-sm border h-100 position-relative">
+                        <i class="fa-solid fa-quote-left quote-icon opacity-25 position-absolute top-0 end-0 m-4 fa-2x text-gold"></i>
+                        <p class="small text-secondary mb-4 italic">"Sistem keamanannya jempolan, pembayaran instan dan
+                            CS merespon pesan WhatsApp dengan sigap saat kami membutuhkan panduan dadakan di Kyoto."</p>
+                        <div class="d-flex align-items-center gap-3">
+                            <img src="https://asset.kompas.com/crops/hXXckvavxujTWDFJdXPmD5T5R94=/0x0:1170x780/1200x800/data/photo/2025/09/20/68ce4e7599469.jpeg?q=80&w=150"
+                                class="rounded-circle profile-img-testi" alt="Reza Rahadian" loading="lazy">
+                            <div>
+                                <h6 class="mb-0 fw-bold text-navy text-white-dark">Reza Rahadian</h6>
+                                <small class="text-muted">Aktor</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. GALLERY SECTION (Bento Style Grid Layout Synchronized) -->
+    <section id="gallery" class="gallery-section py-5 section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-down">
+                <div class="section-tag mb-2">Galeri Foto</div>
+                <h2 class="section-title fw-bold">Dokumentasi Perjalanan LuxeVoyage</h2>
+            </div>
+
+            <!-- Bento-Style Grid Layout for Gallery -->
+            <div class="bento-gallery-grid">
+
+                <!-- RAJA AMPAT PARADISE (Slot 1 & 2) -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="images/garuda-wk.avif" alt="Garuda Wisnu Kencana Bali" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div>
+                            <span class="badge bg-gold text-dark mb-2 py-1 px-2 fw-bold" style="font-size: 0.7rem;">Bali
+                                Resort</span>
+                            <h5 style="color: white;">Garuda Wisnu Kencana Cultural Exploration</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="images/raja-ampat.avif" alt="Gugusan Pulau Raja Ampat" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div>
+                            <span class="badge bg-gold text-dark mb-2 py-1 px-2 fw-bold" style="font-size: 0.7rem;">Raja
+                                Ampat</span>
+                            <h5 style="color: white;">Pulau Raja Ampat</h5>
+                        </div>
+                    </div>
+                </div>
+
+              
+
+                <!-- BALI LUXURY RESORT & TOUR (Slot 3 & 4) -->
+             
+                
+                <!-- KYOTO HISTORICAL HERITAGE (Slot 5 & 6) -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=600"
+                        alt="Kyoto Pagoda" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div>
+                            <span class="badge bg-gold text-dark mb-2 py-1 px-2 fw-bold"
+                                style="font-size: 0.7rem;">Kyoto Heritage</span>
+                            <h5 style="color: white;">Yasaka Pagoda Historical Walk</h5>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="images/kuil-fushimi.jpg" alt="Kuil Fushimi inari" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div>
+                            <span class="badge bg-gold text-dark mb-2 py-1 px-2 fw-bold" style="font-size: 0.7rem;">Jembatan </span>
+                            <h5 style="color: white;">Kuil Fushimi inari</h5>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section py-5 bg-light-section section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-down">
+                <div class="section-tag mb-2">Pertanyaan Populer</div>
+                <h2 class="section-title fw-bold">FAQ Informasi Layanan</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="accordion accordion-flush custom-accordion shadow-sm rounded-4 overflow-hidden"
+                        id="accordionFaq">
+                        <div class="accordion-item bg-glass-card">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold text-navy text-white-dark collapsed"
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne">
+                                    Bagaimana prosedur pembatalan/reschedule tiket wisata?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFaq">
+                                <div class="accordion-body text-secondary small">Permohonan pembatalan atau pergantian
+                                    jadwal dapat diajukan maksimal H-7 sebelum keberangkatan melalui dashboard akun
+                                    pengguna atau menghubungi customer service executive kami.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-glass-card">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold text-navy text-white-dark collapsed"
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo">
+                                    Apakah biaya paket sudah mencakup asuransi jiwa?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFaq">
+                                <div class="accordion-body text-secondary small">Ya, seluruh paket wisata premium
+                                    LuxeVoyage telah diproteksi oleh asuransi perjalanan internasional komprehensif
+                                    tanpa biaya tambahan.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-glass-card">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold text-navy text-white-dark collapsed"
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree">
+                                    Apakah melayani kustomisasi itinerary luar paket?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFaq">
+                                <div class="accordion-body text-secondary small">Tentu saja. Hubungi kami via form
+                                    kontak atau WhatsApp eksklusif untuk merancang liburan spesifik impian Anda bersama
+                                    tim perencana profesional kami.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section py-5 section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-down">
+                <div class="section-tag mb-2">Hubungi Hubungi Kami</div>
+                <h2 class="section-title fw-bold">Konsultasikan Perjalanan Wisata Anda</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="flip-left" data-aos-duration="1200">
+                    <div class="card glass-card p-4 p-md-5 rounded-4 shadow border">
+                        <div class="alert alert-success d-none mb-4 alert-dismissible fade show" role="alert"
+                            id="successAlert">
+                            <i class="fa-solid fa-circle-check me-2"></i> Terima kasih! Pesan Anda berhasil dikirim, tim
+                            reservasi akan segera menghubungi Anda.
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+
+                        <form id="contactForm" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="inputName" class="form-label small fw-bold">Nama Lengkap <span
+                                            class="text-danger">*</span></label>
+                                    <input type="text" class="form-control rounded-3" id="inputName"
+                                        placeholder="Masukkan nama lengkap Anda" required>
+                                    <div class="invalid-feedback">Nama wajib diisi secara valid.</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="inputEmail" class="form-label small fw-bold">Alamat Email <span
+                                            class="text-danger">*</span></label>
+                                    <input type="email" class="form-control rounded-3" id="inputEmail"
+                                        placeholder="nama@email.com" required>
+                                    <div class="invalid-feedback">Masukkan format email yang benar.</div>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="inputMessage" class="form-label small fw-bold">Pesan Anda <span
+                                        class="text-danger">*</span></label>
+                                <textarea class="form-control rounded-3" id="inputMessage" rows="5"
+                                    placeholder="Tulis rincian destinasi impian atau pertanyaan Anda di sini..."
+                                    required></textarea>
+                                <div class="invalid-feedback">Isi pesan tidak boleh dikosongkan.</div>
+                            </div>
+                            <div class="text-end">
+                                <button type="submit"
+                                    class="btn btn-gold btn-lg rounded-pill px-5 w-100 w-md-auto shadow-sm">Kirim Pesan
+                                    <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section bg-navy text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand text-uppercase d-flex align-items-center mb-3 text-white fs-4" href="#">
+                        <i class="fa-solid fa-compass text-gold me-2"></i>
+                        <span>Luxe<span class="text-gold">Voyage</span></span>
+                    </a>
+                    <p class="small opacity-75 custom-text-justify">Menyediakan kualitas petualangan kelas atas premium
+                        yang menjunjung tinggi ketepatan waktu, kemewahan akomodasi, dan memori tak ternilai di setiap
+                        jengkal perjalanan berharga Anda.</p>
+                </div>
+                <div class="col-lg-4 col-md-6 ps-lg-5">
+                    <h5 class="fw-bold mb-3 text-gold text-uppercase tracking-wider small">Kontak Resmi</h5>
+                    <ul class="list-unstyled small opacity-75">
+                        <li class="mb-2"><i class="fa-solid fa-location-dot text-gold me-2"></i> Sudirman Central
+                            Business District (SCBD) Lt. 24, Jakarta Selatan, Indonesia</li>
+                        <li class="mb-2"><i class="fa-solid fa-envelope text-gold me-2"></i> corporate@luxevoyage.com
+                        </li>
+                        <li class="mb-2"><i class="fa-solid fa-phone text-gold me-2"></i> +62 (21) 8888-9999</li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="fw-bold mb-3 text-gold text-uppercase tracking-wider small">Ikuti Sosial Media Kami</h5>
+                    <p class="small opacity-75">Dapatkan penawaran flash-sale menarik khusus pengguna langganan info
+                        berkala.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="social-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon-btn"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon-btn"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="opacity-25 border-white">
+            <div class="text-center mt-3">
+                <p class="small mb-0 opacity-50">&copy; 2026 LuxeVoyage. All Rights Reserved. Designed by Arya Chandra
+                    Dinata.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" class="btn btn-gold btn-back-to-top rounded-circle shadow" id="btnBackToTop"
+        aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
